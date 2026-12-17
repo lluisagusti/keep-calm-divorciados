@@ -1,0 +1,25 @@
+{
+  "name": "keep-calm-divorciados",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Web open-source de KEEP CALM DIVORCIADOS: 357 cartas, reglas absurdas, slideshow participativo y despliegue en GitHub Pages.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lluisagusti/keep-calm-divorciados.git"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && node scripts/serve.mjs",
+    "preview": "node scripts/serve.mjs",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist -b gh-pages --dotfiles"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
