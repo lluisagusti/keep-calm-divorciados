@@ -38,12 +38,20 @@ npm run deploy     # construye y publica dist/ en la rama gh-pages
 ## Publicar en GitHub Pages
 
 1. Crea un repositorio en GitHub y sube este proyecto a la rama `main`.
-2. Sustituye el usuario de ejemplo en `src/site.json` (`repoUrl`) y en `package.json` (`repository.urls`).
+2. Sustituye el usuario de ejemplo en `src/site.json` (`repoUrl`) y en `package.json` (`repository.url`).
 3. El repositorio incluye el workflow `.github/workflows/deploy.yml`: cada push a `main` construye `dist/` y lo publica en la rama `gh-pages` usando la dependencia `gh-pages`.
 4. En GitHub ve a **Settings → Pages** y elige:
    - **Source**: *Deploy from a branch*
    - **Branch**: `gh-pages` / `/ (root)`
 5. Guarda. En unos minutos la web estará en `https://TU_USUARIO.github.io/TU_REPO/`.
+
+Para subir las dos ramas ya creadas en el repositorio local:
+
+```bash
+git remote add origin https://github.com/TU_USUARIO/TU_REPO.git
+git push -u origin main
+git push origin gh-pages
+```
 
 También puedes publicar desde tu máquina:
 
