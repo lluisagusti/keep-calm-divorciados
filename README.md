@@ -4,7 +4,7 @@
 
 **357 cartas para reír, imprimir y perder la paciencia con elegancia.**
 
-[Explorar la colección](https://lluisagusti.github.io/keep-calm-divorciados/cartas.html) · [Modo risa](https://lluisagusti.github.io/keep-calm-divorciados/modo-risa.html) · [Consultar las reglas](https://lluisagusti.github.io/keep-calm-divorciados/reglas.html)
+[Explorar la colección](https://lluisagusti.github.io/keep-calm-divorciados/index.html) · [Modo risa](https://lluisagusti.github.io/keep-calm-divorciados/modo-risa.html) · [Consultar las reglas](https://lluisagusti.github.io/keep-calm-divorciados/reglas.html)
 
 </div>
 
